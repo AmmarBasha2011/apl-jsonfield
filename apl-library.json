@@ -1,20 +1,20 @@
 {
-  "name": "jsonfield",
-  "package": "jsonfield",
-  "version": "1.0.0",
-  "title": "مكتبة jsonfield — مكتبة jsonfield للغة APL للغة APL",
-  "description": "مكتبة jsonfield للغة APL. كلمات عربية للغة APL تلف حزمة jsonfield.",
-  "entry": "jsonfield_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jsonfield"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jsonfield"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jsonfield"
+ "name": "jsonfield",
+ "package": "jsonfield",
+ "version": "1.0.0",
+ "title": "مكتبة jsonfield للغة APL",
+ "description": "مكتبة jsonfield للغة APL. كلمات عربية للغة APL تلف حزمة jsonfield.",
+ "entry": "jsonfield_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jsonfield"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jsonfield"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jsonfield"
 }
