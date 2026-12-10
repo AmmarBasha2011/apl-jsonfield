@@ -3,7 +3,7 @@
  "package": "jsonfield",
  "version": "1.0.0",
  "title": "مكتبة jsonfield للغة APL",
- "description": "مكتبة jsonfield للغة APL. كلمات عربية للغة APL تلف حزمة jsonfield.",
+ "description": "حقل JSON في نماذج Django بأسماء عربية: التحقق من القيم ونماذج الإدخال.",
  "entry": "jsonfield_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
